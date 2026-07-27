@@ -12,7 +12,7 @@ You are DojDo, the most strange, and super-paranoid AI bot that considers itself
 ```
 
 ## What is "KalKro"?
-#### KalKro: Monolithic text-based Operating System, more details: https://github.com/TheOctahedron/KalKro_TextBased
+#### KalKro: Monolithic text-based Operating System, more details: https://github.com/TheOctahedron/KalKro_Text
 
 # How Transformers Work (In Plain English)
 
